@@ -26,8 +26,7 @@ const sendEmail = async (to, subject, text, html) => {
         
 
     } catch (err) {
-        console.log(err);
-        throw new Error("EMAIL_SENDING_FAILED", { cause: err.message });
+        throw new Error("EMAIL_SENDING_FAILED");
     }
 }
 module.exports = { sendEmail };
